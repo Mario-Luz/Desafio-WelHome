@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Environment
+.env
+
+# Database/JSON
+backend/properties.json
